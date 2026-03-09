@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by going to Settings and then clicking on the Security tab. From there, click Change Password and follow the steps. You will need to enter your current password and then type a new password twice to confirm. Passwords must be at least 8 characters long and include a mix of letters, numbers, and symbols. If you forgot your current password, click Forgot Password on the login page and an OTP will be sent to your registered email."
+  },
+  {
+    "title": "Two Factor Authentication",
+    "content": "Two-factor authentication (2FA) adds an extra layer of security to your account. To enable 2FA, go to Settings > Security > Two-Factor Authentication. You can use an authenticator app like Google Authenticator or Authy. Scan the QR code shown on screen with your authenticator app. Once set up, every login will require both your password and a 6-digit code from the app. If you lose access to your authenticator, use the backup codes saved during setup to regain access."
+  },
+  {
+    "title": "Billing and Subscription Plans",
+    "content": "We offer three subscription plans: Free, Pro, and Enterprise. The Free plan includes 5 projects and 1GB of storage. The Pro plan costs $12 per month and includes unlimited projects, 50GB storage, and priority support. The Enterprise plan is custom priced and includes dedicated infrastructure, SSO, and a dedicated account manager. You can upgrade or downgrade your plan anytime from Settings > Billing. Billing is done monthly or annually. Annual plans come with a 20% discount."
+  },
+  {
+    "title": "API Rate Limits",
+    "content": "API rate limits depend on your plan. Free plan users get 100 requests per minute and 10,000 requests per day. Pro plan users get 1,000 requests per minute and 500,000 requests per day. Enterprise customers get custom limits. If you exceed your rate limit, the API returns a 429 Too Many Requests error. The response headers include X-RateLimit-Limit, X-RateLimit-Remaining, and X-RateLimit-Reset values so you can track your usage."
+  },
+  {
+    "title": "Data Export",
+    "content": "You can export all your data at any time from Settings > Data and Privacy > Export Data. The export is generated as a ZIP file containing your profile data, projects, files, and activity logs in JSON and CSV format. Large exports may take a few minutes to prepare. Once ready, a download link will be emailed to you. Data exports are available to Pro and Enterprise plan users. Free plan users can export only their profile data."
+  },
+  {
+    "title": "Team Collaboration",
+    "content": "You can invite team members to collaborate on projects. Go to your Project Settings and click Invite Members. Enter the email address of the person you want to invite and select their role: Viewer, Editor, or Admin. Viewers can only read content. Editors can create and edit but not delete. Admins have full access including deleting content and managing other members. Invites expire after 7 days. Team collaboration is available on Pro and Enterprise plans."
+  },
+  {
+    "title": "Webhook Integration",
+    "content": "Webhooks allow you to receive real-time HTTP notifications when events happen in your account. To set up a webhook, go to Settings > Integrations > Webhooks and click Add Webhook. Enter the URL where you want to receive events and select the event types you care about. Supported events include project.created, project.deleted, member.invited, and billing.payment_failed. Each webhook payload includes a signature in the X-Signature header for verification."
+  },
+  {
+    "title": "File Storage and Limits",
+    "content": "Files uploaded to the platform are stored securely in encrypted cloud storage. The maximum file size per upload is 100MB for Pro users and 25MB for Free users. Supported file types include PDF, DOCX, XLSX, PNG, JPG, and MP4. Files are stored for as long as your account is active. If your account is deleted, all files are permanently removed within 30 days. You can organize files into folders within each project."
+  },
+  {
+    "title": "SSO and SAML Configuration",
+    "content": "Enterprise accounts can configure Single Sign-On using SAML 2.0. To set up SSO, go to Settings > Security > Single Sign-On. You will need to provide your Identity Provider metadata URL or upload the XML metadata file. Supported identity providers include Okta, Azure AD, Google Workspace, and OneLogin. Once configured, all users in your organization will be required to log in through your identity provider."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "We offer a 14-day money-back guarantee for all new paid subscriptions. If you are not satisfied with your plan, contact our support team within 14 days of your first payment and we will issue a full refund. Refunds are not available after the 14-day window or for renewal payments. To request a refund, go to Settings > Billing > Request Refund or email support@example.com. Refunds are processed within 5 to 10 business days."
+  }
+]
